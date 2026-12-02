@@ -2,7 +2,7 @@
 
 I build software for machines and the people who use them. My work has taken me from a Siemens CNC controller in Chemnitz to an asset-tracking system for 1,000 devices in Sweden.
 
-**[Explore the interactive portfolio](https://admir.dev/)** · [Skip the boat and open the desktop](https://admir.dev/desktop/index.html) · [LinkedIn](https://www.linkedin.com/in/admir-sabanovic-cs-kalmar/)
+**[Try the CNC energy replay](https://admireswe.github.io/AdmireSwe/demos/spindle-ledger/)** · [Explore the interactive portfolio](https://admir.dev/) · [Open the desktop](https://admir.dev/desktop/index.html) · [LinkedIn](https://www.linkedin.com/in/admir-sabanovic-cs-kalmar/)
 
 ## What happened on the machine?
 
@@ -12,9 +12,9 @@ At TU Chemnitz, a Siemens SINUMERIK controller was returning readings, but the S
 
 **Spindle Ledger** is a small, public example of the next question I’d ask. When the spindle stops, how much power does the rest of the machine still draw? Pick a synthetic run, line up spindle speed with power, and change the electricity tariff to see the cost. Every interval behind the calculation is visible.
 
-[![Spindle Ledger showing synchronised spindle-speed and power traces for a synthetic CNC run](assets/spindle-ledger.png)](demos/spindle-ledger/)
+[![Spindle Ledger showing synchronised spindle-speed and power traces for a synthetic CNC run](assets/spindle-ledger.png)](https://admireswe.github.io/AdmireSwe/demos/spindle-ledger/)
 
-[Download the project ZIP](https://github.com/AdmireSwe/AdmireSwe/archive/HEAD.zip) · [How to open the replay and check the maths](demos/spindle-ledger/)
+[Launch Spindle Ledger](https://admireswe.github.io/AdmireSwe/demos/spindle-ledger/) · [Read the calculation and tests](demos/spindle-ledger/) · [Download the project ZIP](https://github.com/AdmireSwe/AdmireSwe/archive/HEAD.zip)
 
 ## How I build with AI
 
