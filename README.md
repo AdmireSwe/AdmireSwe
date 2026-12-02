@@ -1,16 +1,29 @@
-## Hi there 👋
+[![Admir Sabanovic — industrial software and applied AI. A CNC tool over a milled pocket.](assets/profile-hero.png)](https://admir.dev/)
 
-<!--
-**AdmireSwe/AdmireSwe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software for machines and the people who use them. My work has taken me from a Siemens CNC controller in Chemnitz to an asset-tracking system for 1,000 devices in Sweden.
 
-Here are some ideas to get you started:
+**[Explore the interactive portfolio](https://admir.dev/)** · [Skip the boat and open the desktop](https://admir.dev/desktop/index.html) · [LinkedIn](https://www.linkedin.com/in/admir-sabanovic-cs-kalmar/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What happened on the machine?
+
+At TU Chemnitz, a Siemens SINUMERIK controller was returning readings, but the SMARAGD dashboard was missing values. I traced the problem to the API, corrected the machine assignment, and checked the display against the live controller. In the integration work, 32 of 38 queried OPC UA nodes returned good readings. I mapped 24 signals into Telegraf.
+
+**[Open the SMARAGD case study](https://admir.dev/apps/cdui/)** and enter **Tell me about Smaragd**.
+
+**Spindle Ledger** is a small, public example of the next question I’d ask. When the spindle stops, how much power does the rest of the machine still draw? Pick a synthetic run, line up spindle speed with power, and change the electricity tariff to see the cost. Every interval behind the calculation is visible.
+
+[![Spindle Ledger showing synchronised spindle-speed and power traces for a synthetic CNC run](assets/spindle-ledger.png)](demos/spindle-ledger/)
+
+[Download the project ZIP](https://github.com/AdmireSwe/AdmireSwe/archive/HEAD.zip) · [How to open the replay and check the maths](demos/spindle-ledger/)
+
+## How I build with AI
+
+**ATLAS Knowledge.** I split a document-search feature across six coding agents and brought their changes together in one API. The interesting review question was whether a document outside a user's permissions could affect which results ranked highest. The implementation filters candidates before ranking. The merged PR includes the integration decisions, failure cases and verification steps.
+
+[Read the engineering review](https://github.com/AdmireSwe/atlas-knowledge/pull/3) · [Explore ATLAS](https://github.com/AdmireSwe/atlas-knowledge)
+
+**Conversational UI Runtime.** Type a request and the interface changes. A local interpreter turns the request into a structured screen description. The runtime validates it and renders a known set of components. Try it in English or German.
+
+[Try the interface](https://admir.dev/apps/cdui/) · [Read the runtime architecture](https://github.com/AdmireSwe/cdui-runtime)
+
+Based in Chemnitz and planning a move to Switzerland. I’m interested in software development and integration roles where I can stay involved through deployment.
