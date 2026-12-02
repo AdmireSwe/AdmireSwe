@@ -27,3 +27,11 @@ At TU Chemnitz, a Siemens SINUMERIK controller was returning readings, but the S
 [Try the interface](https://admir.dev/apps/cdui/) · [Read the runtime architecture](https://github.com/AdmireSwe/cdui-runtime)
 
 Based in Chemnitz and planning a move to Switzerland. I’m interested in software development and integration roles where I can stay involved through deployment.
+
+## Swiss observation archive
+
+I built [Franc Fixings](https://admireswe.github.io/franc-fixings/) and [Basel Weather Ledger](https://admireswe.github.io/basel-weather-ledger/) in December 2026. Together they cover 1,507 dates with a weekly extreme in the ECB’s EUR/CHF reference rate or the weather at Basel-Binningen.
+
+**How to read my GitHub contribution graph.** Franc Fixings has 920 retrospective data commits. Each one uses the original ECB observation date as its Git author date, so historical green squares from this repository represent exchange-rate records imported in 2026. Basel Weather Ledger was published as a single data snapshot in 2026.
+
+[![Swiss observation calendar showing 167 selected dates in 2022 and 1,507 across 2018–2026. Teal marks currency extrema, green marks weather peaks, and yellow marks both.](assets/observations.svg)](https://admireswe.github.io/basel-weather-ledger/)
